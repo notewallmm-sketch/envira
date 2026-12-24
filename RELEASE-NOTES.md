@@ -1,6 +1,6 @@
-## Envira v0.9.1-alpha - Super Alpha
+## Envira 0.3.1-alpha - Super Alpha
 
-First public alpha of **Envira**, built off the GTA 6 PC port community line
+First public alpha of **Envira 0.3.1**, built off the GTA 6 PC port community line
 (GTA 6 ports / VODKA). Windows x64. Expect bugs.
 
 ### Download
@@ -11,7 +11,7 @@ First public alpha of **Envira**, built off the GTA 6 PC port community line
 ### What it installs
 
 - `C:\xtrace\Envira` - Envira launcher (Electron UI)
-- `C:\xtrace\EnviraGame` - runtime `v0.9.1`: `Envira-Next.exe` (verified
+- `C:\xtrace\EnviraGame` - runtime based on upstream VODKA v0.9.1: `Envira-Next.exe` (verified
   `a05c7ff5...`), default configs, `shader-replace` pack (184 files)
 - setup asks for your game folder (the one holding `game_scarlett_master.exe`)
   and never modifies game files. No game assets, saves, caches or keys are

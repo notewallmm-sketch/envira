@@ -13,13 +13,13 @@ and is meant for single-player modding only.
 ## Download the alpha
 
 Grab **Envira-Setup.exe** from the repository Releases (0.9.1-alpha, Super Alpha).
-It installs the new Envira launcher UI + Envira runtime v0.9.1 into `C:\xtrace` and asks
+It installs the new Envira launcher UI + Envira runtime (upstream base v0.9.1) into `C:\xtrace` and asks
 for your game folder; no game files are included. Read docs/ALPHA.md / release notes
 for defaults, known issues and the verification hash.
 
 ## Status
 
-- runtime base: upstream v0.9.1, rebased forward each upstream release (never reverted)
+- Envira version: **0.3.1 super alpha**; runtime base: upstream VODKA v0.9.1, rebased forward each upstream release (never reverted)
 - lineage: v0.7.1 -> v0.7.3 / v0.7.6 -> v0.7.7 -> v0.8.0 -> v0.9.1
 - launcher: Envira Electron app (its own UI, presets, History view, pipeline strip)
 - in-game overlay: Envira's own old-style overlay and F10 menu (kept intentionally)

@@ -1,4 +1,4 @@
-# Patch ledger (public summary)
+# Patch ledger (public summary)`n`nEnvira own version: 0.3.1 (super alpha, runtime based on upstream VODKA v0.9.1).
 
 Every Envira change gets a number. The full shop ledger lives with the private
 working tree; this is the public summary of the current line.
