@@ -1,0 +1,6 @@
+; Envira launcher options (example). Copy to options.ini beside the game folder.
+resolution = 1920x1080
+frame_rate = 30
+stream_budget = default
+runner = next
+timing = off

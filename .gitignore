@@ -1,0 +1,14 @@
+target/
+*.exe
+*.dll
+*.pdb
+*.log
+*.profraw
+*.profdata
+cache/
+logs/
+backups/
+.env
+node_modules/
+__pycache__/
+*.tmp
