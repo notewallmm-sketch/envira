@@ -1,9 +1,10 @@
 # Envira
 
-A community fork and tuning shop for the GTA VI PC port on Windows: an Envira-named
-runtime (Rust) with stability fixes, VRAM and streaming tuning, NVIDIA-focused
-shader fixes, and an Electron launcher with its own black-and-white overlay,
-performance panel and session History.
+Built off the **GTA 6 PC port** community line (GTA VI PC ports / VODKA):
+a community fork and tuning shop for the GTA VI PC port on Windows — an
+Envira-named runtime (Rust) with stability fixes, VRAM and streaming tuning,
+NVIDIA-focused shader fixes, and an Electron launcher with its own black-and-white
+overlay, performance panel and session History.
 
 Envira is built on top of upstream [VODKA](https://github.com/skuza-oss/vodka) by
 skuza-oss (mirror: https://git.vodka.build/skuza/vodka) and the forks it credits. It is not an official Rockstar build, contains no game files,
