@@ -10,6 +10,13 @@ Envira is built on top of upstream [VODKA](https://github.com/skuza-oss/vodka) b
 skuza-oss (mirror: https://git.vodka.build/skuza/vodka) and the forks it credits. It is not an official Rockstar build, contains no game files,
 and is meant for single-player modding only.
 
+## Download the alpha
+
+Grab **Envira-Setup.exe** from the repository Releases (0.9.1-alpha, Super Alpha).
+It installs the new Envira launcher UI + Envira runtime v0.9.1 into `C:\xtrace` and asks
+for your game folder; no game files are included. Read docs/ALPHA.md / release notes
+for defaults, known issues and the verification hash.
+
 ## Status
 
 - runtime base: upstream v0.9.1, rebased forward each upstream release (never reverted)
