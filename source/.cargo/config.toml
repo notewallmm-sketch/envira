@@ -1,0 +1,13 @@
+[env]
+# Tracy's client (`envira-tracy`, feature `tracy`) without call stacks: the
+# layer asks for none, and on Windows their set-up loads every module's
+# symbols through DbgHelp and changes `_NT_SYMBOL_PATH`.
+TRACY_CLIENT_SYS_CXXFLAGS = "-DTRACY_NO_CALLSTACK"
+
+[build]
+# x86-64-v3 (AVX2, BMI1/BMI2, FMA, F16C, LZCNT, MOVBE, POPCNT, SSE4.2,
+# CMPXCHG16B): the consoles the title was made for are this level, and the
+# shader translator, frame preparation and memory loops get the wider
+# vector instructions. The build exe checks the CPU level at start; a PC
+# below this level needs a build with this line removed.
+rustflags = ["-C", "target-cpu=x86-64-v3"]

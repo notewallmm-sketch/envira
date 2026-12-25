@@ -1,0 +1,56 @@
+[package]
+name = "envira"
+description = "Command-line front end: inspect, census, convert, run."
+version = "0.9.1"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "envira"
+path = "src/main.rs"
+
+[dependencies]
+envira-core.workspace = true
+envira-pe.workspace = true
+envira-loader.workspace = true
+envira-hle.workspace = true
+envira-shader = { workspace = true, features = ["host"] }
+envira-game.workspace = true
+# Only for the diagnostics build's counting allocator (`main.rs` `HEAP`).
+envira-gpu.workspace = true
+mimalloc.workspace = true
+anyhow.workspace = true
+blake3.workspace = true
+memchr.workspace = true
+clap.workspace = true
+walkdir.workspace = true
+envira-tracy.workspace = true
+envira-ultrawide.workspace = true
+tracing.workspace = true
+
+[features]
+replay = ["envira-gpu/replay"]
+# Debug-level logs and the debugging switches (frame capture, stack dumps,
+# the host debug layer, scripted keys). Off in a plain release build.
+diagnostics = [
+    "envira-core/diagnostics",
+    "envira-gpu/diagnostics",
+    "envira-hle/diagnostics",
+    "envira-loader/diagnostics",
+    "envira-shader/diagnostics",
+]
+# A Tracy profiler client (`envira-tracy`): zones, frame marks, plots and
+# thread names for `tracy-profiler` or `tracy-capture` to read. Off in the
+# release and diag builds.
+tracy = ["envira-tracy/tracy"]
+# NVIDIA's Aftermath on Windows (`envira-gpu` `aftermath.rs`, `ENVIRA_AFTERMATH`): built only
+# when asked for (`--features aftermath`).
+aftermath = ["envira-hle/aftermath"]
+# Periodically flush LLVM PGO counters during -Cprofile-generate training runs
+# (Envira exits via TerminateProcess so atexit handlers do not run).
+pgo-flush = []
+
+[lints]
+workspace = true

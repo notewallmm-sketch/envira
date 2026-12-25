@@ -42,6 +42,10 @@ for defaults, known issues and the verification hash.
 - **Observability:** `logs/play.log` with hitch breakdowns, card memory summaries,
   card timing, and pipe/relay diagnostics; plus the launcher's session History.
 
+## Source
+
+The published runtime source for the alpha is in `source/README.md` (Envira runtime tree, upstream v0.9.1 base). Build outputs, caches, logs, game files and local shop scripts are not included.
+
 ## Layout
 
 ```
