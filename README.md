@@ -12,9 +12,9 @@ and is meant for single-player modding only.
 
 ## Download the alpha
 
-Grab **Envira-Setup.exe** from the repository Releases (0.9.1-alpha, Super Alpha).
+Grab **Envira-Setup.exe** from the repository Releases (**v0.3.1-alpha**, Super Alpha).
 It installs the new Envira launcher UI + Envira runtime (upstream base v0.9.1) into `C:\xtrace` and asks
-for your game folder; no game files are included. Read docs/ALPHA.md / release notes
+for your game folder; no game files are included. Read RELEASE-NOTES.md
 for defaults, known issues and the verification hash.
 
 ## Status
